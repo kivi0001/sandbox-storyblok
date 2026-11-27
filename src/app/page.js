@@ -7,7 +7,7 @@ async function StoryblokContent() {
   await connection();
   const storyblokApi = getStoryblokApi();
   const { data } = await storyblokApi.get(
-    cdn / stories / home,
+    `cdn/stories/home`,
     {
       version: "draft",
     },
